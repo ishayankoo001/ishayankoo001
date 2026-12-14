@@ -10,7 +10,7 @@ I build AI systems end to end — and measure them. My favourite projects are th
 
 ## ⭐ Featured projects
 
-- **[course-notes-agent](https://github.com/ishayankoo001/course-notes-agent)** — Eval-first RAG over my own course notes, with grounded refusals when the answer is not in them. Dense retrieval (pgvector) benchmarked against a hand-rolled BM25 baseline — they tie at recall@5 0.98 on a 62-question set, which the README discusses honestly. Python, FastAPI, PostgreSQL/pgvector.
+- **[course-notes-agent](https://github.com/ishayankoo001/course-notes-agent)** — Eval-first RAG over my own course notes, with grounded refusals when the answer is not in them. On the 53 in-scope questions, recall@5 was 0.98 for dense retrieval (pgvector) and 0.92 for BM25. The other nine questions tested refusals. Python, FastAPI, PostgreSQL/pgvector.
 - **[chess-openings-as-memes](https://github.com/ishayankoo001/chess-openings-as-memes)** — DMA2 data-mining project: do trap openings spread like memes? Stafford Gambit vs Queen's Gambit adoption across 30 months of Lichess rated blitz games (2019 + 2020-07–2021-12), aggregated by opening and rating bin, with a cascade/PCA/decay analysis design. Python, pandas, SQLite.
 - **[Messenger](https://github.com/ishayankoo001/Messenger)** — A full-stack messaging app (WASAText): 1:1 and group chats, emoji comments, message forwarding and profile/group photos. Go REST API, Vue 3, SQLite, Docker.
 - **[K-armed-bandit](https://github.com/ishayankoo001/K-armed-bandit)** — A small ε-greedy bandit experiment: 11 Gaussian arms, optimistic initial values, 500 iterations. Python, NumPy, PyTorch.
